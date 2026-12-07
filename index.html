@@ -266,6 +266,15 @@
     .summary{display:block !important}
     fieldset,.summary{box-shadow:none}
   }
+  /* Text size buttons */
+  .text-size{display:flex; align-items:center; gap:8px}
+  .text-size span{font-size:.95rem; font-weight:600; color:var(--ink-soft)}
+  .text-size button{
+    min-width:44px; min-height:44px; padding:6px 10px; cursor:pointer;
+    border:1.5px solid var(--sage); border-radius:8px; background:transparent;
+    color:var(--sage-deep); font:inherit; font-weight:700;
+  }
+  .text-size button:hover{background:var(--sage-tint)}
 </style>
 </head>
 <body>
@@ -273,6 +282,11 @@
 
   <header class="topbar">
     <a class="brand" href="https://crgvrplus.wordpress.com/"><svg class="logo" viewBox="34 14 86 48" width="79" height="44" role="img" aria-label="CRGVR+"><text x="76.5" y="31" text-anchor="middle" font-family="'Source Sans 3',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18" font-weight="800" fill="#2B2D3A" textLength="74" lengthAdjust="spacingAndGlyphs">CRGVR+</text><image x="55.0" y="37" width="42.0" height="23.0" href="data:image/png;base64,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" /></svg></a>
+    <div class="text-size" role="group" aria-label="Text size">
+      <span>Text size</span>
+      <button type="button" id="textSmaller" aria-label="Make text smaller">A−</button>
+      <button type="button" id="textLarger" aria-label="Make text larger">A+</button>
+    </div>
     <a class="backlink" href="https://crgvrplus.wordpress.com/">← Back to CRGVR+</a>
   </header>
 
@@ -558,6 +572,21 @@
         breathBtn.textContent = 'Breathe again';
       }
     }, 1000);
+  });
+  /* ---- Text size buttons ---- */
+  // Three sizes: normal, larger, largest.
+  // Changes both the base text (px) and the rem-based sizes, so everything scales together.
+  var sizes = [1, 1.15, 1.3];
+  var level = 0;
+  function applySize(){
+    document.documentElement.style.fontSize = (16 * sizes[level]) + 'px';
+    document.body.style.fontSize = (18 * sizes[level]) + 'px';
+  }
+  document.getElementById('textLarger').addEventListener('click', function(){
+    if(level < sizes.length - 1){ level++; applySize(); }
+  });
+  document.getElementById('textSmaller').addEventListener('click', function(){
+    if(level > 0){ level--; applySize(); }
   });
 })();
 </script>
