@@ -20,7 +20,7 @@ I have worked in long-term care as a therapeutic recreation specialist for almos
 
 I built the main site on WordPress.com, free plan, using the Assembler theme. It has five pages — Home, About, Blog, Community, Resources — and two blog posts. I built the pages with WordPress blocks: headings, paragraphs, images, buttons, and navigation. The site also uses Jetpack for subscriptions and comments. Blog posts use text and Pexels photos with credit. The Resources page links to Medicare Care Compare, the National Institute on Aging, and the Alzheimer's Association.
 - **Theme:** Assembler (WordPress.com block theme), customized in the Site Editor
-- **Blocks:** Heading, Paragraph, Image, Buttons, Navigation (including a custom link to the mood check-in), and Columns/Group for layout
+- **Blocks:** Heading, Paragraph, Buttons, and Navigation (site header menu, including a custom link to the mood check-in)
 - **Plugins:** None on the live site. The WordPress.com free plan does not allow plugins. I tested the WP Accessibility plugin in WordPress Playground (Lab 6) and planned to use it for a text-size and high-contrast toolbar; instead, I added A+ / A− text-size buttons to the check-in page with JavaScript.
 - **Built-in features:** Jetpack (subscriptions and comments), included with WordPress.com
 - **Development tools:** GitHub and GitHub Pages (hosting the check-in page), the GitHub web editor, Figma (sitemap and wireframes), WordPress Playground (plugin testing), and Claude, an AI tool (help writing parts of the check-in code and the breathing exercise)
