@@ -46,4 +46,5 @@ I published it through GitHub Pages: public repo `CRGVRcheckin`, `index.html` at
 
 - `index.html` — the mood check-in page
 - `README.md` — this file
+- WordPress content export 
 - The demo video, Final Project Report, and Slides are submitted separately in Brightspace.
